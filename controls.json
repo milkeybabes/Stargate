@@ -1,0 +1,10 @@
+{
+  "up": "a",
+  "down": "z",
+  "reverse": "tab",
+  "fire": "return",
+  "thrust": "right shift",
+  "smart_bomb": "right ctrl",
+  "hyperspace": "space",
+  "inviso": "left shift"
+}
